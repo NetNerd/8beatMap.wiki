@@ -10,7 +10,7 @@ The numerator and denominator must be integers, and note that the denominator ca
 
 　
 
-For changing time signatures, some more work is needed:  
+For changing time signatures during a song, some more work is needed:  
 * Starting bar number should be whatever you want to be displayed after the change **minus one** (minus one because the internal representation of bars starts at 0, not 1).
 * Starting tick should be set to the number of quarter-notes (4分音符) before the change multiplied by 12 (there are 12 ticks in a quarter note, or 48 in a bar at 4/4 time). It's helpful to convert this into number of ticks in a bar first (eg. 36 in a bar at 3/4 time).
 * Numerator and denominator's meanings are unchanged.
