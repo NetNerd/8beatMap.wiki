@@ -6,7 +6,7 @@ To set an altered time signature, you need to open the chart in a text editor (e
 
 This value is a repeating list of `[starting bar number(小節数)],[starting tick],[numerator(拍子)],[denominator(分)]`, with semicolons between entries.  
 **For example, to set a 3/4 (4分の3拍子) time signature** for the entire song, change it to `0,0,3,4` -- this starts at tick 0 (start of song), sets the bar number to 0, and makes a 3/4 signature.  
-The numerator and denominator must be integers, and note that the denominator cannot be greater than 48, and values that aren't a factor of 48 (1,2,3,4,6,8,12,16,24,48) may behave weirdly.
+The numerator and denominator must be integers, and note that the denominator cannot be greater than 48, and denominator values that aren't a factor of 48 (1,2,3,4,6,8,12,16,24,48) may behave weirdly.
 
 　
 
