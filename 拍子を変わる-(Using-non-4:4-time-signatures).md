@@ -12,8 +12,10 @@ The numerator and denominator must be integers, and note that the denominator ca
 
 For changing time signatures during a song, some more work is needed:  
 * Starting bar number should be whatever you want to be displayed after the change **minus one** (minus one because the internal representation of bars starts at 0, not 1).
-* Starting tick should be set to the number of quarter-notes (4分音符) before the change multiplied by 12 (there are 12 ticks in a quarter note, or 48 in a bar at 4/4 time). It's helpful to convert this into number of ticks in a bar first (eg. 36 in a bar at 3/4 time).
+* Starting tick should be set to the number of quarter-notes (4分音符) before the change multiplied by 12 (there are 12 ticks in a quarter note, or 48 in a bar at 4/4 time). It's helpful to convert this into number of ticks in a bar first (eg. 36 in a bar at 3/4 time). You can press '/' on your keyboard to see tick numbers at bar changes in the chart.
 * Numerator and denominator's meanings are unchanged.
 * And don't forget about the semicolons
 
 For example: setting a time signatures setting of `0,0,4,4;8,384,3,4;12,528,4,4` will make a chart with 8 bars at 4/4 (until start of bar 9[8+1]/tick 384), 4 bars at 3/4 (until start of bar 13[12+1]/tick 528), then the rest of the chart at 4/4. Note that 528 = 8\*48 + 4\*36 (total of all previous sections).
+
+Tip: To just insert a single 3/4 measure in a 4/4 chart, you can start a 4/4 bar a 12 ticks earlier than usual (where the 3/4 would end) (eg. `0,0,4,4;4,180,4,4` -- 180 = 4\*48 - 12).
