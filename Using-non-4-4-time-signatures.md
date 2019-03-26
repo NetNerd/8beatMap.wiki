@@ -2,7 +2,7 @@
 
 &nbsp;
 
-To set an altered time signature, you need to open the chart in a text editor (eg. Notepad) and change the first "BUTTON3" value. **(TODO: add screenshot)**
+To set an altered time signature, you need to open the chart in a text editor (eg. Notepad) and change the first "BUTTON3" value. ![](https://raw.githubusercontent.com/NetNerd/8beatMap/master/screenshots/wiki/changetimesig-fs8.png)
 
 This value is a repeating list of `[starting bar number],[starting tick],[numerator],[denominator]`, with semicolons between entries.  
 **For example, to set a 3/4 time signature** for the entire song, change it to `0,0,3,4` -- this starts at tick 0 (start of song), sets the bar number to 0, and makes a 3/4 signature.  
