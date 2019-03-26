@@ -1,18 +1,18 @@
-8beatMap supports using non-4/4 time signatures for both a whole chart or only portions of it, but there is no UI option to set this.
+8beatMap supports using non-4/4 (4分の4拍子じゃない) time signatures for both a whole chart or only portions of it, but there is no UI option to set this.
 
 &nbsp;
 
 To set an altered time signature, you need to open the chart in a text editor (eg. Notepad) and change the first "BUTTON3" value. ![](https://raw.githubusercontent.com/NetNerd/8beatMap/master/screenshots/wiki/changetimesig-fs8.png)
 
-This value is a repeating list of `[starting bar number],[starting tick],[numerator],[denominator]`, with semicolons between entries.  
-**For example, to set a 3/4 time signature** for the entire song, change it to `0,0,3,4` -- this starts at tick 0 (start of song), sets the bar number to 0, and makes a 3/4 signature.  
+This value is a repeating list of `[starting bar number],[starting tick],[numerator(拍子)],[denominator(分)]`, with semicolons between entries.  
+**For example, to set a 3/4 (4分の3拍子) time signature** for the entire song, change it to `0,0,3,4` -- this starts at tick 0 (start of song), sets the bar number to 0, and makes a 3/4 signature.  
 The numerator and denominator must be integers, and note that the denominator cannot be greater than 48, and values that aren't a factor of 48 (1,2,3,4,6,8,12,16,24,48) may behave weirdly.
 
 　
 
 For changing time signatures, some more work is needed:  
 * Starting bar number should be whatever you want to be displayed after the change **minus one** (minus one because the internal representation of bars starts at 0, not 1).
-* Starting tick should be set to the number of quarter-notes before the change multiplied by 12 (there are 12 ticks in a quarter note, or 48 in a bar at 4/4 time). It's helpful to convert this into number of ticks in a bar first (eg. 36 in a bar at 3/4 time).
+* Starting tick should be set to the number of quarter-notes (4分音符) before the change multiplied by 12 (there are 12 ticks in a quarter note, or 48 in a bar at 4/4 time). It's helpful to convert this into number of ticks in a bar first (eg. 36 in a bar at 3/4 time).
 * Numerator and denominator's meanings are unchanged.
 * And don't forget about the semicolons
 
