@@ -2,7 +2,7 @@
 
 &nbsp;
 
-To set an altered time signature, you need to open the chart info dialog and fill out the time signatures table.
+To set an altered time signature, you need to open the chart info dialog and fill out the time signatures table.  
 ![](https://raw.githubusercontent.com/NetNerd/8beatMap/master/screenshots/wiki/changetimesig-fs8.png)
 
 The rows of the table set properties that will be used to determine the current time signature for any point (tick) in the chart.
