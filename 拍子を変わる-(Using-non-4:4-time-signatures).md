@@ -1,8 +1,8 @@
-8beatMap supports using non-4/4 (4分の4拍子じゃない) time signatures for both a whole chart or only portions of it, but there is no UI option to set this.
+8beatMap supports using non-4/4 (4分の4拍子じゃない) time signatures for both a whole chart or only portions of it, but there is no simple editor for it.
 
 &nbsp;
 
-To set an altered time signature, you need to open the chart in a text editor (eg. Notepad) and change the first "BUTTON3" value. ![](https://raw.githubusercontent.com/NetNerd/8beatMap/master/screenshots/wiki/changetimesig-fs8.png)
+To set an altered time signature, you need to open the chart info dialog and enter a specially formatted value in the "Time Signatures" (拍子) box.
 
 This value is a repeating list of `[starting bar number(小節数)],[starting tick],[numerator(拍子)],[denominator(分)]`, with semicolons between entries.  
 **For example, to set a 3/4 (4分の3拍子) time signature** for the entire song, change it to `0,0,3,4` -- this starts at tick 0 (start of song), sets the bar number to 0, and makes a 3/4 signature.  
