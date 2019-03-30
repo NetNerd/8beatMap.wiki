@@ -18,7 +18,9 @@ For changing time signatures during a song, some more work is needed:
 * Starting tick should be set to the number of quarter-notes (4分音符) before the change multiplied by 12 (there are 12 ticks in a quarter note, or 48 in a bar at 4/4 time). You can press '/' on your keyboard to see tick numbers at all bar lines in the chart.
 * Numerator and denominator's meanings are unchanged.
 * You can delete a row by clicking on the arrow next to it, then pressing the delete key on your keyboard.
-* If you select rows (or parts of them) by holding down shift, you can copy and paste them over other rows. (To insert a row, copy all rows after where you wish to insert it and paste them further down in the table)
+* If you select rows (or parts of them) by holding down shift, you can copy and paste them over other rows.
+    * To insert a new row, copy all rows after where you wish to insert it and paste them further down in the table.
+    * Note: if running with Mono instead of .NET Framework, press escape if necessary after pasting to clear the input.
 
 As an example: setting values of `0,0,4,4; 8,384,3,4; 12,528,4,4` will make a chart with 8 bars at 4/4 (until start of bar 9[8+1]/tick 384), 4 bars at 3/4 (until start of bar 13[12+1]/tick 528), then the rest of the chart at 4/4. Note that 528 = 8\*48 + 4\*36 (total of all previous sections).
 
